@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "文章",
+    "slug": "wenzhang",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "wenzhang",
+    "platforms": ["ios"],
+    "ios": {
+      "bundleIdentifier": "app.wenzhang.reader",
+      "supportsTablet": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-document-picker",
+      "expo-secure-store"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
